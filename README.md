@@ -15,7 +15,7 @@
  
  🌱 I’m currently learning **Rust**
 
- 👨‍💻 All of my projects are available at [yoni-tad.com](https://yoni-tad.com)
+ 👨‍💻 All of my projects are available at [yonitad.dev](https://yonitad.dev)
 
 💬 Ask me about **Nextjs, React, Flutter, Node.js, MySQL... or anything [here](https://github.com/yoni-tad/yoni-tad/issues)**
 
